@@ -1,0 +1,101 @@
+.billing-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #444;
+  letter-spacing: 0.01em;
+}
+
+.optional {
+  color: #aaa;
+  font-weight: 400;
+}
+
+.form-input {
+  border: 1px solid #e2e4ef;
+  border-radius: 6px;
+  padding: 8px 11px;
+  font-size: 13px;
+  color: #333;
+  background: #fff;
+  outline: none;
+  height: 38px;
+  width: 100%;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+.form-input::placeholder { color: #c5c8d8; }
+.form-input:focus {
+  border-color: #5b7ef5;
+  box-shadow: 0 0 0 3px rgba(91,126,245,0.12);
+}
+
+.select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.form-select {
+  appearance: none;
+  cursor: pointer;
+  padding-right: 30px;
+}
+.select-arrow {
+  position: absolute;
+  right: 10px;
+  font-size: 11px;
+  color: #888;
+  pointer-events: none;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: #555;
+  border: 1px solid #dde0ed;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+.btn-cancel:hover { background: #f5f6fa; }
+
+.btn-save {
+  background: #5b7ef5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+.btn-save:hover { background: #4a6ce4; }
